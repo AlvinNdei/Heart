@@ -30,6 +30,6 @@ for scale in range(11,17):
 t.penup()
 t.goto(0,-10)
 t.color("white")
-t.write("I love you", align="center", font=("Arial", 16, "bold"))
+t.write("I LOVE YOU", align="center", font=("Arial", 16, "bold"))
 
 turtle.done()
