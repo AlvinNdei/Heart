@@ -3,21 +3,33 @@ import math
 
 screen = turtle.Screen()
 screen.bgcolor("black")
+screen.title("A Heart for you")
 
 t = turtle.Turtle()
 
-t.speed(1)
+t.speed(0)
 t.hideturtle()
-t.penup()
 t.color("#ffb6c1")
+t.pensize(2)
+t.penup()
 
-for scale in range(11,17):
-    for i in range(120):
-        angle = i * (math.pi *2 )/120
 
-        x=16 * (math.sin(angle) ** 3) * scale
-        y=(13 * math.cos(angle) - 5 * math.cos(2 * angle)- 2 * math.cos(3 * angle) - math.cos(4 * angle)) * scale
+for i in range(120):
+    angle = i * (math.pi *2 )/120
 
+    x=16 * (math.sin(angle) ** 3) * 10
+    y=(13 * math.cos(angle) - 5 * math.cos(2 * angle)- 2 * math.cos(3 * angle) - math.cos(4 * angle)) * 10
+    if i ==0:
         t.goto(x,y)
-        t.write("I love you", align="center", font=("Arial", 8, "bold"))
-        turtle.done()
+        t.pendown()
+    else:
+        t.goto(x,y)
+
+    t.goto(0,120)
+
+t.penup()
+t.goto(0,-10)
+t.color("white")
+t.write("I love you", align="center", font=("Arial", 16, "bold"))
+
+turtle.done()
