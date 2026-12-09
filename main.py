@@ -1,16 +1,18 @@
-import turtle
-import math
+import turtle#module that draws graphics and animations
+import math#a math module
 
+#Screen setup for drawing
 screen = turtle.Screen()
 screen.bgcolor("black")
 screen.title("A Heart for you")
 
+#turtle setup
 t = turtle.Turtle()
 
 t.speed(0)
 t.hideturtle()
 t.color("#ffb6c1")
-t.pensize(2)
+t.pensize(1)
 t.penup()
 
 for scale in range(11,17):
